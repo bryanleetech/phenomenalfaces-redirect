@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phenomenal Faces Makeup Artistry has moved</title>
+  <meta name="description" content="Phenomenal Faces Makeup Artistry has moved to phenomenalfacesmua.com.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#141516">
+  <link rel="canonical" href="https://phenomenalfacesmua.com/">
+  <meta http-equiv="refresh" content="15; url=https://phenomenalfacesmua.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112.5,300;112.5,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #141516;
+      --cream: #fff8d7;
+      --cream-soft: rgba(255, 248, 215, 0.72);
+      --line: rgba(255, 248, 215, 0.28);
+      --font: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--font);
+      font-stretch: 112.5%;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+
+    .nav {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .wordmark { font-size: 18px; text-decoration: none; letter-spacing: 0.01em; }
+    .pill-sm {
+      background: var(--cream);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 15px;
+      padding: 7px 14px;
+      border-radius: 999px;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .eyebrow {
+      font-size: 15px;
+      color: var(--cream-soft);
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-weight: 300;
+      font-size: clamp(44px, 8vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      max-width: 12ch;
+      margin-bottom: 28px;
+    }
+    .lede {
+      font-size: clamp(16px, 2.2vw, 19px);
+      line-height: 1.45;
+      max-width: 34ch;
+      margin-bottom: 40px;
+    }
+    .lede strong { font-weight: 400; border-bottom: 1px solid var(--line); }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 300px;
+      max-width: 100%;
+      height: 56px;
+      background: var(--cream);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 16px;
+      border-radius: 999px;
+      transition: opacity 0.2s ease;
+    }
+    .button:hover, .button:focus-visible { opacity: 0.88; }
+    .button:focus-visible { outline: 2px solid var(--cream); outline-offset: 4px; }
+
+    .countdown {
+      width: 300px;
+      max-width: 100%;
+      margin-top: 28px;
+    }
+    .track {
+      height: 1px;
+      background: var(--line);
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .bar {
+      height: 100%;
+      width: 100%;
+      background: var(--cream);
+      transform-origin: left center;
+      animation: drain 15s linear forwards;
+    }
+    @keyframes drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+    .count { font-size: 14px; color: var(--cream-soft); }
+
+    footer {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .foot {
+      border-top: 1px solid var(--line);
+      padding: 22px 0 28px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px 24px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--cream-soft);
+    }
+
+    @media (max-width: 520px) {
+      .wordmark { font-size: 16px; }
+      main { padding-top: 32px; }
+      .foot { justify-content: center; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar { animation: none; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="wordmark" href="https://phenomenalfacesmua.com/">phenomenalfacesmua</a>
+    <a class="pill-sm" href="https://phenomenalfacesmua.com/">Visit</a>
+  </header>
+
+  <main>
+    <p class="eyebrow">Phenomenal Faces Makeup Artistry</p>
+    <h1>We've moved to a new home</h1>
+    <p class="lede">Find me now at <strong>phenomenalfacesmua.com</strong>. Please update your bookmarks.</p>
+    <a class="button" href="https://phenomenalfacesmua.com/">Go to the new site</a>
+    <div class="countdown">
+      <div class="track" aria-hidden="true"><div class="bar"></div></div>
+      <p class="count">Taking you there in <span id="secs">15</span> <span id="unit">seconds</span></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <span>Elevated makeup for weddings, media moments, and life's finest occasions</span>
+      <span>@phenomenalfacesmua</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var target = 'https://phenomenalfacesmua.com/';
+      var s = 15;
+      var secs = document.getElementById('secs');
+      var unit = document.getElementById('unit');
+      var t = setInterval(function () {
+        s--;
+        if (s >= 0) {
+          secs.textContent = s;
+          unit.textContent = s === 1 ? 'second' : 'seconds';
+        }
+        if (s <= 0) { clearInterval(t); window.location.replace(target); }
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
